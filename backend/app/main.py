@@ -15,6 +15,8 @@ from app.websocket import handlers  # noqa: F401 - registers Socket.IO event han
 from app.websocket.socket_manager import sio
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     await init_db()
